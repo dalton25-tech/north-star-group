@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | NORTH STAR GROUP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="index.html" class="brand">
+    <span class="brand-icon">🐺</span>
+    <span>NORTH STAR <small>GROUP</small></span>
+  </a>
+  <button class="menu-toggle" id="menuToggle">☰</button>
+  <nav id="navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="products.html">Products</a>
+    <a href="news.html">News</a>
+    <a class="active" href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero">
+    <p class="eyebrow">GET IN TOUCH</p>
+    <h1>Contact NORTH STAR GROUP</h1>
+    <p>We welcome enquiries, questions and business opportunities.</p>
+  </section>
+
+  
+<section class="section">
+  <p class="eyebrow">CONTACT OUR TEAM</p>
+  <h2>Let's start a conversation.</h2>
+  <p class="section-description">
+    Send us an enquiry about our products, business
+    opportunities or general questions.
+  </p>
+
+  <div class="contact-layout">
+
+    <form id="contactForm" class="contact-form">
+
+      <label for="name">Full name</label>
+      <input id="name" name="name" type="text"
+        placeholder="Enter your name" required minlength="2">
+
+      <label for="email">Email address</label>
+      <input id="email" name="email" type="email"
+        placeholder="example@email.com" required>
+
+      <label for="subject">Enquiry type</label>
+      <select id="subject" name="subject" required>
+        <option value="">Select an enquiry</option>
+        <option>Customer Support</option>
+        <option>Business Partnership</option>
+        <option>Product Enquiry</option>
+        <option>General Enquiry</option>
+      </select>
+
+      <label for="message">Your message</label>
+      <textarea id="message" name="message"
+        rows="6" placeholder="Write your message..."
+        required minlength="10"></textarea>
+
+      <button class="btn primary" type="submit">
+        Prepare Message
+      </button>
+
+      <p id="formFeedback" class="form-feedback"
+        role="status" aria-live="polite"></p>
+
+    </form>
+
+    <div class="contact-information">
+      <h3>Contact information</h3>
+
+      <div class="info-card">
+        <h3>Customer Care</h3>
+        <p>Product assistance and customer questions.</p>
+      </div>
+
+      <div class="info-card">
+        <h3>General Enquiries</h3>
+        <p>Business, partnerships and collaborations.</p>
+      </div>
+
+      <div class="info-card">
+        <h3>Location</h3>
+        <p>Lusaka, Zambia.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+    <div class="product-grid">
+
+      <article class="product-card">
+        <span class="product-icon">◉</span>
+        <h3>Customer Care</h3>
+        <p>For customer questions, product assistance
+        and support-related enquiries.</p>
+      </article>
+
+      <article class="product-card">
+        <span class="product-icon">✉</span>
+        <h3>General Enquiries</h3>
+        <p>For partnerships, business opportunities,
+        collaborations and other company matters.</p>
+      </article>
+
+      <article class="product-card">
+        <span class="product-icon">⌖</span>
+        <h3>Our Location</h3>
+        <p>Lusaka, Zambia.</p>
+        <p>Registered office information will be
+        published when finalised.</p>
+      </article>
+
+    </div>
+
+    <div class="contact-note">
+      <h2>Have something to discuss?</h2>
+      <p>Our official contact channels will be published
+      here once they are established.</p>
+    </div>
+  </>
+</main>
+
+<footer>
+  <div class="footer-brand">✦ NORTH STAR GROUP</div>
+  <p>Building the Future with Technology.</p>
+  <p class="copyright">© 2026 NORTH STAR GROUP. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
